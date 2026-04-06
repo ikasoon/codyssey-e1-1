@@ -26,5 +26,5 @@ init.defaultbranch=main
 ## GitHub / VSCode 연동 상태
 
 ![GitHub 연동 화면](../screenshots/github.png)
-!
+
 ![VSCode GitHub 화면](../screenshots/vscode.png)
