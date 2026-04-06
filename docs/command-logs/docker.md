@@ -148,6 +148,30 @@ CONTAINER ID   NAME      CPU %     MEM USAGE / LIMIT   MEM %     NET I/O   BLOCK
 ## 컨테이너 실행 실습
 
 ```shell
+~/Projects/01_Active/E1-1 main ?13                    17:13:53
+❯ docker run --rm hello-world
+
+Hello from Docker!
+This message shows that your installation appears to be working correctly.
+
+To generate this message, Docker took the following steps:
+ 1. The Docker client contacted the Docker daemon.
+ 2. The Docker daemon pulled the "hello-world" image from the Docker Hub.
+    (amd64)
+ 3. The Docker daemon created a new container from that image which runs the
+    executable that produces the output you are currently reading.
+ 4. The Docker daemon streamed that output to the Docker client, which sent it
+    to your terminal.
+
+To try something more ambitious, you can run an Ubuntu container with:
+ $ docker run -it ubuntu bash
+
+Share images, automate workflows, and more with a free Docker ID:
+ https://hub.docker.com/
+
+For more examples and ideas, visit:
+ https://docs.docker.com/get-started/
+
 ~/Projects/01_Active/E1-1/tmp main ?15                    17:53:26
 ❯ docker run -dit --rm ubuntu bash
 da8bfb0ebb68a01959b35b9f92445f723ea9e72884fcc92ff0a5e5ebf4aa7cad
