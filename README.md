@@ -17,10 +17,10 @@
 
 ## 문서 안내
 
-- [터미널 조작 및 권한 실습](docs/terminal.md)
-- [Docker 운영, 커스텀 이미지, 포트/마운트/볼륨](docs/docker.md)
-- [Git 설정, GitHub 연동](docs/git-github.md)
-- [트러블슈팅](docs/troubleshooting.md)
+- [터미널 조작 및 권한 실습](docs/command-logs/terminal.md)
+- [Docker 운영, 커스텀 이미지, 포트/마운트/볼륨](docs/command-logs/docker.md)
+- [Git 설정, GitHub 연동](docs/command-logs/git-github.md)
+- [트러블슈팅](docs/command-logs/troubleshooting.md)
 
 ## 수행 항목 체크리스트
 
@@ -41,9 +41,9 @@
 
 검증 명령과 결과는 각 세부 문서에 코드블록으로 정리했다.
 
-- 터미널/권한: [docs/terminal.md](docs/terminal.md)
-- Docker 전반: [docs/docker.md](docs/docker.md)
-- Git/GitHub: [docs/git-github.md](docs/git-github.md)
+- 터미널/권한: [docs/command-logs/terminal.md](docs/command-logs/terminal.md)
+- Docker 전반: [docs/command-logs/docker.md](docs/command-logs/docker.md)
+- Git/GitHub: [docs/command-logs/git-github.md](docs/command-logs/git-github.md)
 
 포트 매핑과 마운트/볼륨 검증은 `docker run`, `docker volume` 출력으로 확인했다.  
 브라우저 기반 증거는 현재 저장소에 포함된 페이지 스크린샷으로 보강했다.
@@ -52,4 +52,3 @@
 
 - 웹 서버 소스: [app/index.html](app/index.html)
 - 커스텀 이미지 정의: [Dockerfile](Dockerfile)
-
